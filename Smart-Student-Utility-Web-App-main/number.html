@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Number Analyzer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="tool-page" id="numberPage">
+<header class="navbar">
+    <a href="index.html">🏠 Home</a>
+    <button id="themeToggle" class="theme-toggle" onclick="toggleTheme()">☀️</button>
+</header>
+
+<h2>Number Analyzer</h2>
+
+<input type="number" id="numberInput" placeholder="Enter number">
+<button onclick="analyzeNumber()">Analyze</button>
+<button onclick="resetFields()">Reset</button>
+
+<p id="numberResult"></p>
+<p id="numberList"></p>
+
+<script src="script.js"></script>
+</body>
+</html>

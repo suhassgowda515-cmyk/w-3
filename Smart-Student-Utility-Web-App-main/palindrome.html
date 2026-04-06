@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Palindrome Checker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="tool-page" id="palPage">
+<header class="navbar">
+    <a href="index.html">🏠 Home</a>
+    <button id="themeToggle" class="theme-toggle" onclick="toggleTheme()">☀️</button>
+</header>
+
+<h2>Palindrome Checker</h2>
+
+<input type="text" id="palInput" placeholder="Enter word" oninput="updatePalCount()">
+<p id="palCount">Characters: 0</p>
+<button onclick="checkPalindrome()">Check</button>
+<button onclick="resetFields()">Reset</button>
+
+<p id="palResult"></p>
+
+<script src="script.js"></script>
+</body>
+</html>
